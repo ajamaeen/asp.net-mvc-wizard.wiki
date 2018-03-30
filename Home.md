@@ -3,3 +3,6 @@ kindly check this series of articles starting from object model to fully functio
 
 [Smart ASP.Net MVC Wizard](http://ajamaeen.blogspot.com/2018/03/smart-aspnet-mvc-wizard-part-1.html)
 
+
+![ASP.Net Wizard](https://4.bp.blogspot.com/-DWwGZBPOVc8/Wr5SIX7zl6I/AAAAAAAAAlY/sg3rEv1RGV8lLLQsuI6lyh9nUTjr4n-2QCLcBGAs/s1600/final%2Bsmart%2Bwizard.PNG)
+
